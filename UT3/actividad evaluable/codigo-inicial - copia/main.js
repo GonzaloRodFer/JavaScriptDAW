@@ -72,24 +72,24 @@ function analizarNumeros() {
   ficha.textoNacimiento = fechaNacimiento;
   let fecha = ficha.textoNacimiento.split("/");
   dia = fecha[0];
-  mes = fehca[1];
-  anno = fehca[2];
-  diaBinario = dia.toString(2);
-  mesBinario = mes.toString(2);
-  annoBinario = anno.toString(2);
-  diaOctal = dia.toString(8);
-  mesOctal = mes.toString(8);
-  annoOctal = anno.toString(8);
-  diaHexadecimal = dia.toString(16);
-  mesHexadecimal = mes.toString(16);
-  annoHexadecimal = anno.toString(16);
+  mes = fecha[1];
+  anno = fecha[2];
+  diaBinario = Number(dia.toString(2));
+  mesBinario = Number(mes.toString(2));
+  annoBinario = Number(anno.toString(2));
+  diaOctal = Number(dia.toString(8));
+  mesOctal = Number(mes.toString(8));
+  annoOctal = Number(anno.toString(8));
+  diaHexadecimal = Number(dia.toString(16));
+  mesHexadecimal = Number(mes.toString(16));
+  annoHexadecimal = Number(anno.toString(16));
   fechaBinario = `${diaBinario}/${mesBinario}/${annoBinario}`;
   fechaOctal = `${diaOctal}/${mesOctal}/${annoOctal}`;
   fechaHexadecimal = `${diaHexadecimal}/${mesHexadecimal}/${annoHexadecimal}`;
-  mostrar(`Fecha de nacimiento: ${fechaNacimiento}`);
-  //mostrar(`Fecha de nacimiento: ${fechaBinario}`);
-  //mostrar(`Fecha de nacimiento: ${fechaOctal}`);
-  //mostrar(`Fecha de nacimiento: ${fechaHexadecimal}`);
+  mostrar(`Fecha de nacimiento: ${fechaNacimiento} <br>`);
+  mostrar(`Fecha de nacimiento: ${fechaBinario} <br>`);
+  mostrar(`Fecha de nacimiento: ${fechaOctal} <br>`);
+  mostrar(`Fecha de nacimiento: ${fechaHexadecimal} <br>`);
 }
 
 // 3. DATE --------------------------------------------------------------
