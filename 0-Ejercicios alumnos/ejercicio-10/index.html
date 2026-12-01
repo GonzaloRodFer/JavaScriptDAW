@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM-DOM children</title>
+  </head>
+  <body>
+    <script>
+      //Apartado a
+      function crearTabla(filas, columnas) {
+        let t = document.createElement("table");
+        document.body.append(t);
+        for (let i = 0; i < filas; i++) {
+          let fila = document.createElement("tr");
+          for (let j = 0; j < columnas; j++) {
+            let columna = document.createElement("td");
+            columna.textContent = `${i}-${j}`;
+            fila.append(columna);
+          }
+          t.append(fila);
+        }
+        return t;
+      }
+
+      //Apartado b
+      function insertarTabla(tabla, columnas) {
+        document.body.append(tabla);
+        let fila = document.createElement("tr");
+        tabla.append(fila);
+        for (let i = 0; i < columnas; i++) {
+          let columna = document.createElement("td");
+          columna.textContent = `${i}`;
+          fila.append(columna);
+        }
+        return tabla;
+      }
+      //Apratado c
+      function insertarTitulo(tabla) {
+        let tit = document.createElement("h1");
+        h1.textContent = "Primer Título";
+        let tit2 = document.createElement("h2");
+        h2.textContent = "Segundo Título";
+        tabla.before(tit);
+        tabla.before(tit2);
+        return tabla;
+      }
+      //Apratado d
+      //Apratado e
+      //Apratado f
+      //Comprobaciones
+      //a
+      let tabla = crearTabla(3, 4);
+      //b
+      let tabla2 = crearTabla(0, 0);
+      insertarTabla(tabla2, 5);
+      //c
+      let tabla3 = crearTabla(2, 2);
+      insertarTitulo(tabla3);
+      //d
+      //e
+      //f
+    </script>
+  </body>
+</html>

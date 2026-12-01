@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  </head>
+  <body>
+    <form name="search">
+      <label
+        >Buscar en la página:
+        <input type="text" name="search" />
+      </label>
+      <input type="submit" value="Search!" />
+    </form>
+
+    <hr />
+
+    <form name="search-person">
+      Buscar a los visitantes:
+      <table id="age-table">
+        <tbody>
+          <tr>
+            <td>Edad:</td>
+            <td id="age-list">
+              <label>
+                <input type="radio" name="age" value="young" />menor de
+                18</label
+              >
+              <label>
+                <input type="radio" name="age" value="mature" />18-50</label
+              >
+              <label>
+                <input type="radio" name="age" value="senior" />mayor de
+                50</label
+              >
+            </td>
+          </tr>
+
+          <tr>
+            <td>Más:</td>
+            <td>
+              <input type="text" name="info[0]" />
+              <input type="text" name="info[1]" />
+              <input type="text" name="info[2]" />
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <input type="submit" value="Search!" />
+    </form>
+    <script>
+      /****
+      ¿Cómo encontrar?…
+          * La tabla con id="age-table".
+          * Todos los elementos labeldentro de la tabla (debería haber 3).
+          * El primer td en la tabla (con la palabra "Edad").
+          * El form con name="search".
+          * El primer input en ese formulario.
+          * El último input en ese formulario.
+      ***/
+      //Apartado a
+      let tabla = document.getElementById("age-table");
+      let labels = tabla.querySelectorAll("label");
+      let td = tabla.querySelector("td");
+      let form = document.querySelector('form[name="search"]');
+      let input = formSearch.elements[0];
+      let ultimoInput = formSearch.elements[formSearch.elements.lenght - 1];
+      //Apartado b
+      document.querySelector("p.destacado");
+      document.querySelectorAll("p.destacado")[0];
+      //Apartado c
+      // a)	x.outerHTML: <h1 id=”id1” class=”c2”>Título</h1>
+      // b)	z[0].innerHTML: Coche
+      // c)	y: null
+      // d)	v: nodelist[]
+      // e)	t[0].innerHTML: Coche
+      // f)	x.innerHTML: Títluo
+      // g)	w.length: 0
+    </script>
+  </body>
+</html>

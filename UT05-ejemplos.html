@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UT5 – Ejemplos del DOM</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        max-width: 900px;
+        margin: 20px auto;
+        padding: 0 20px;
+        line-height: 1.4;
+      }
+      section {
+        border: 1px solid #ccc;
+        border-left: 6px solid #f0c400;
+        padding: 10px 16px;
+        margin: 16px 0;
+      }
+      section > h2 {
+        margin-top: 0;
+        font-size: 18px;
+        color: #1f3864;
+      }
+      .apartado {
+        font-size: 13px;
+        color: #777;
+      }
+      table {
+        border-collapse: collapse;
+      }
+      th,
+      td {
+        border: 1px solid #999;
+        padding: 3px 10px;
+      }
+      code {
+        color: #9c2a00;
+      }
+      /* Clases que usan los ejemplos del apartado 7 */
+      .seleccionada {
+        background-color: #fff2cc;
+      }
+      .agotado {
+        color: #999;
+        text-decoration: line-through;
+      }
+      /* Apartado 7.3 */
+      #caja {
+        width: 200px;
+        padding: 10px;
+        background-color: rgb(255, 0, 0);
+        color: white;
+      }
+    </style>
+  </head>
+  <body class="documento importante">
+    <h1 id="titulo">UT5 – Ejemplos del DOM</h1>
+    <ul>
+      <li>Abre las herramientas del desarrollador (F12), ve a la pestaña <b>Consola</b> y escribe o pega
+      los ejemplos del tema.</li>
+	  <li>Si un ejemplo modifica la página, recárgala (F5) antes de probar el
+      siguiente.</li>
+    </ul>
+
+    <!-- Apartados 2 y 3: recorrer y buscar -->
+    <section id="lista">
+      <h2>Lista <span class="apartado">(apartados 2, 3 y 6)</span></h2>
+      <ul>
+        <li>John</li>
+        <li>Pete</li>
+        <li>Ann</li>
+      </ul>
+    </section>
+
+    <!-- Apartados 2.5, 3.4 y 7: tablas, closest, clases -->
+    <section id="tabla">
+      <h2>Tabla <span class="apartado">(apartados 2.5, 3.4 y 7.1)</span></h2>
+      <table id="productos">
+        <thead>
+          <tr><th>Producto</th><th>Precio</th><th>Stock</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Teclado</td><td class="precio">25</td><td>12</td></tr>
+          <tr><td>Monitor</td><td class="precio">189</td><td>0</td></tr>
+          <tr><td>Ratón</td><td class="precio">15</td><td>30</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Apartado 3.2: querySelector con formularios -->
+    <section id="formulario">
+      <h2>Formulario <span class="apartado">(apartado 3.2)</span></h2>
+      <form name="search">
+        <label>Buscar: <input type="text" name="texto" /></label>
+        <label><input type="checkbox" name="exacto" checked /> Búsqueda exacta</label>
+        <label><input type="checkbox" name="mayus" /> Distinguir mayúsculas</label>
+        <input type="submit" value="Buscar" />
+      </form>
+    </section>
+
+    <!-- Apartados 4 y 5: nodos, atributos y dataset -->
+    <section id="atributos">
+      <h2>Nodos y atributos <span class="apartado">(apartados 4 y 5)</span></h2>
+      <div id="pruebas">Div para probar <code>innerHTML</code> y <code>textContent</code>.</div>
+      <p id="p" data-about="Mi párrafo preferido" data-fecha-alta="2026-11-21">
+        Párrafo con atributos <code>data-*</code>.
+      </p>
+      <p><img id="foto" src="gato.png" alt="Un gato" /> (la imagen no existe: solo se usan sus atributos)</p>
+      <p><a id="enlace" href="/tutorial">Enlace relativo</a></p>
+      <!-- Un comentario: también es un nodo -->
+    </section>
+
+    <!-- Apartado 6: modificar el documento -->
+    <section id="modificar">
+      <h2>Modificar el documento <span class="apartado">(apartado 6)</span></h2>
+      <div id="one">one</div>
+      <div class="alert" id="mensaje">
+        <strong>¡Hola!</strong> Usted ha leído un importante mensaje.
+      </div>
+    </section>
+
+    <!-- Apartado 7: estilos -->
+    <section id="estilos">
+      <h2>Estilos <span class="apartado">(apartado 7)</span></h2>
+      <div id="caja">Caja con estilos en el CSS</div>
+    </section>
+
+    <!-- Apartado 8: eventos -->
+    <section id="eventos">
+      <h2>Eventos <span class="apartado">(apartado 8)</span></h2>
+      <button id="saludar">Saludar</button>
+      <p id="salida"></p>
+    </section>
+
+  </body>
+</html>
