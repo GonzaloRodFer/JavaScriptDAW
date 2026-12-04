@@ -150,6 +150,53 @@
           ubicacion: "Oficina J",
         },
       ];
+      let tabla = document.createElement("tabla");
+      document.body.append(tabla);
+
+      let cabecera1 = document.createElement("th");
+      tabla.append(cabecera1);
+      cabecera1.textContent = "TIPO";
+
+      let cabecera2 = document.createElement("th");
+      tabla.append(cabecera2);
+      cabecera2.textContent = "MODELO";
+
+      let cabecera3 = document.createElement("th");
+      tabla.append(cabecera3);
+      cabecera3.textContent = "FECHA COMPRA";
+
+      let cabecera4 = document.createElement("th");
+      tabla.append(cabecera4);
+      cabecera4.textContent = "FECHA FIN GARANTIA";
+
+      let cabecera5 = document.createElement("th");
+      tabla.append(cabecera5);
+      cabecera5.textContent = "UBICACION";
+
+      for (let elem of equiposInformaticos) {
+        let filas = document.createElement("tr");
+        tabla.append(filas);
+
+        let columna1 = document.createElement("td");
+        filas.append(columna1);
+        columna1.textContent = `${elem.tipo}`;
+
+        let columna2 = document.createElement("td");
+        filas.append(columna2);
+        columna2.textContent = `${elem.modelo}`;
+
+        let columna3 = document.createElement("td");
+        filas.append(columna3);
+        columna3.textContent = `${elem.fechaCompra}`;
+
+        let columnas4 = document.createElement("td");
+        filas.append(columnas4);
+        columnas4.textContent = `${elem.fechaFinGarantia}`;
+
+        let columna5 = document.createElement("td");
+        filas.append(columna5);
+        columna5.textContent = `${elem.ubicacion}`;
+      }
     </script>
   </body>
 </html>

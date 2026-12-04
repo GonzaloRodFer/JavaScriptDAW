@@ -35,18 +35,24 @@
         }
         return tabla;
       }
-      //Apratado c
+      //Apartado c
       function insertarTitulo(tabla) {
         let tit = document.createElement("h1");
         tit.textContent = "Primer Título";
-        let tit2 = document.createElement("h2");
-        tit2.textContent = "Segundo Título";
         tabla.before(tit);
-        tabla.before(tit2);
       }
-      //Apratado d
-      //Apratado e
-      //Apratado f
+      //Apartado d
+      function eliminarFila(tabla, numFila) {
+        if (tabla.rows[numFila]) {
+          tabla.rows[numFila].remove();
+        }
+      }
+      //Apartado e
+      function clonarTabla(tabla) {
+        let copia = tabla.cloneNode(true);
+        tabla.after(copia);
+        return copia;
+      }
       //Comprobaciones
       //a
       let tabla = crearTabla(3, 4);
@@ -54,11 +60,13 @@
       let tabla2 = crearTabla(0, 0);
       insertarTabla(tabla2, 5);
       //c
-      let tabla3 = crearTabla(2, 2);
+      let tabla3 = crearTabla(2, 4);
       insertarTitulo(tabla3);
       //d
+      let tabla4 = crearTabla(3, 2);
+      eliminarFila(tabla4, 1);
       //e
-      //f
+      clonarTabla(tabla);
     </script>
   </body>
 </html>

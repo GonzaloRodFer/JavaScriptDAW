@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crear lista con prompt (do...while)</title>
+  </head>
+  <body>
+    <h1>Lista de elementos</h1>
+
+    <script>
+      const ul = document.createElement("ul");
+      document.body.append(ul);
+
+      let texto;
+      do {
+        texto = prompt("Introduce el contenido para el elemento de la lista:");
+        if (texto) {
+          let li = document.createElement("li");
+          li.textContent = texto;
+          ul.append(li);
+        }
+      } while (texto != null && texto.trim() != "");
+    </script>
+  </body>
+</html>

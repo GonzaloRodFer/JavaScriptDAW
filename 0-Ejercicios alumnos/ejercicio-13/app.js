@@ -38,7 +38,27 @@ function obtenerLista() {
 }
 
 function mostrarPokemon(pokemon) {
-  // Tu código aquí
+  let ficha = document.getElementById("ficha");
+  let ul = document.createElement("ul");
+  ficha.append(ul);
+
+  let li1 = document.createElement("li");
+  let li2 = document.createElement("li");
+  let li3 = document.createElement("li");
+  let li4 = document.createElement("li");
+  let li5 = document.createElement("li");
+  let li6 = document.createElement("li");
+  let li7 = document.createElement("li");
+
+  ul.append(li1);
+  ul.append(li2);
+  ul.append(li3);
+  ul.append(li4);
+  ul.append(li5);
+  ul.append(li6);
+  ul.append(li7);
+
+  li1.textContent = pokemon.namo;
 }
 
 function mostrarLista(datos) {
