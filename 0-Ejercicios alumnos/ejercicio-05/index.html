@@ -55,7 +55,15 @@
     Después, añade al texto de cada <li> el número de sus <li> descendientes entre corchetes
     (por ejemplo, "Animales [9]"). Si no tiene ninguno, no añadas nada.
      *****/
-      // ... tu código...
+      let li = document.querySelectorAll("li");
+      for (const l of li) {
+        let textoPropio = l.firstChild.textContent;
+        let totalDescendientes = l.querySelectorAll("li").length;
+        console.log(`${textoPropio}: ${totalDescendientes}`);
+        if (totalDescendientes > 0) {
+          l.firstChild.textContent = `${textoPropio} [${totalDescendientes}]`;
+        }
+      }
     </script>
   </body>
 </html>
