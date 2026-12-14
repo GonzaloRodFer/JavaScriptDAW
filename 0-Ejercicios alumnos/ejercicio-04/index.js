@@ -21,10 +21,14 @@ switch (elemento.nodeName) {
 
 //Apartado b
 //1.
-//Es correcto pero no es necesario separarlo con un mas.
-elemento.textContent = "Hola<br>";
+//No es correcto con el textContent porque no identifica las etiquetas.
+elemento.textContent = "Hola" + "<br>";
+//Opción correcta
+elemento.innerHTML = "Hola<br>";
 //2.
+//Interpreta el texto como HTML y al no haber una url correcta devuelve el error.
 div.innerHTML = '<img src="x" onerror="alert(1)">';
+//Interpreta el texto como una cadena de texto y la devuelve tal cual.
 div.textContent = '<img src="x" onerror="alert(1)">';
 //Apartado c
 const frase = `${elemento.textContent} es una distribución de ${elemento.parentElement.id}`;

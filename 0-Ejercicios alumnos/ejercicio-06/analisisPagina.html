@@ -62,7 +62,21 @@
     </div>
     <script>
       let parrafos = document.querySelectorAll("p");
+      let enlaces = document.querySelectorAll("a[href]");
+      let info = document.getElementById("info");
       let textoParrafo = parrafos[1].textContent.trim();
+      let enlacesPrueba = 0;
+      for (const enlace of enlaces) {
+        if (enlace.href === "http://prueba/") {
+          enlacesPrueba++;
+        }
+      }
+
+      const datos = [
+        `Dirección del primer enlace: ${parrafos.length}`,
+        `Texto del segundo párrafo: ${textoParrafo}`,
+        `Numero de enlaces de la página: ${enlaces.length}`,
+      ];
     </script>
   </body>
 </html>

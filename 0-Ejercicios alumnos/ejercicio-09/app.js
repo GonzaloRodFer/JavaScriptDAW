@@ -17,5 +17,27 @@ const productos = [
 
   c) Pruébala en la consola: mostrarCategoria("fruta");
 */
-
-// Tu código
+//a)
+let div = document.getElementById("tarjetas");
+for (const producto of productos) {
+  let tarjeta = document.createElement("div");
+  tarjeta.dataset.id = producto.id;
+  tarjeta.dataset.nombre = producto.nombre;
+  tarjeta.dataset.categoria = producto.categoria;
+  div.append(tarjeta);
+  tarjeta.textContent = producto.nombre;
+  tarjeta.classList.add("tarjeta");
+}
+//b)
+function mostrarCategoria(categoria) {
+  let tarjetas = div.querySelectorAll("div.tarjeta");
+  for (const tarjeta of tarjetas) {
+    if (tarjeta.dataset.categoria !== categoria) {
+      tarjeta.hidden = true;
+    } else {
+      tarjeta.hidden = false;
+    }
+  }
+}
+//c)
+mostrarCategoria("fruta");

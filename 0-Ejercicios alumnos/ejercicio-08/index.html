@@ -21,14 +21,24 @@
 
     <script>
       /***********
-    Haz que los enlaces externos se vean de color naranja añadiéndoles la clase "externo"
-    (definida en el CSS). No cambies la propiedad style.
+      Haz que los enlaces externos se vean de color naranja añadiéndoles la clase "externo"
+      (definida en el CSS). No cambies la propiedad style.
 
-    Un link es externo si:
-      * Su href tiene ://
-      * Pero no comienza con http://internal.com.
-    *************/
-      // ...Tu código...
+      Un link es externo si:
+        * Su href tiene ://
+        * Pero no comienza con http://internal.com.
+      *************/
+      enlaces.forEach((a) => {
+        if (
+          a.href.includes("://") &&
+          !a.href.startsWith("http://internal.com") &&
+          !a.href.startsWith("file:///")
+        ) {
+          // a.setAttribute("class", "externo");
+          // a.className = "externo";
+          a.classList.add("externo");
+        }
+      });
     </script>
   </body>
 </html>
