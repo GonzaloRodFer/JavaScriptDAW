@@ -43,7 +43,6 @@
         </ul>
       </li>
     </ul>
-
     <script>
       /*****
     Hay un árbol estructurado como ul/li anidado.
@@ -57,11 +56,11 @@
      *****/
       let li = document.querySelectorAll("li");
       for (const l of li) {
-        let textoPropio = l.firstChild.textContent;
+        let texto = l.firstChild.textContent;
         let totalDescendientes = l.querySelectorAll("li").length;
-        console.log(`${textoPropio}: ${totalDescendientes}`);
+        console.log(`${texto}: ${totalDescendientes}`);
         if (totalDescendientes > 0) {
-          l.firstChild.textContent = `${textoPropio} [${totalDescendientes}]`;
+          l.firstChild.textContent = `${texto} [${totalDescendientes}]`;
         }
       }
     </script>

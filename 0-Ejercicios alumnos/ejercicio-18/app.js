@@ -6,5 +6,3 @@
      usando classList.toggle(clase, condicion).
   c) Muestra en el párrafo #resumen cuántos productos son caros.
 */
-
-// Tu código
