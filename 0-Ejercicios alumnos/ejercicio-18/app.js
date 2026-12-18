@@ -6,3 +6,14 @@
      usando classList.toggle(clase, condicion).
   c) Muestra en el párrafo #resumen cuántos productos son caros.
 */
+const campoTabla = document.querySelector("tbody");
+const fila = campoTabla.querySelectorAll("tr");
+
+const prodCaros = [];
+
+for (const fila of filas) {
+  const precio = fila.querySelector("td:nth-child(2)");
+  const stock = fila.querySelector("td:nth-child(3)");
+  fila.classList.toggle("caro", precio.textContent > 100);
+  fila.classList.toggle("caro", precio.textContent > 100);
+}

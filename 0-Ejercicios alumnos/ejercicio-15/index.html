@@ -1,15 +1,13 @@
 <!DOCTYPE html>
 <html>
+  <head>
+    <meta charset="utf-8" />
+  </head>
 
-<head>
-  <meta charset="utf-8">
-</head>
+  <body>
+    <div id="tree"></div>
 
-<body>
-
-  <div id="tree"></div>
-
-  <!-- El resultado debe ser:
+    <!-- El resultado debe ser:
 <div id="tree">
 <ul>
   <li>Fish
@@ -38,31 +36,43 @@
 </div>
 -->
 
-  <script>
-    let data = {
-      "Fish": {
-        "trout": {},
-        "salmon": {}
-      },
-
-      "Tree": {
-        "Huge": {
-          "sequoia": {},
-          "oak": {}
+    <script>
+      let data = {
+        Fish: {
+          trout: {},
+          salmon: {},
         },
-        "Flowering": {
-          "apple tree": {},
-          "magnolia": {}
+
+        Tree: {
+          Huge: {
+            sequoia: {},
+            oak: {},
+          },
+          Flowering: {
+            "apple tree": {},
+            magnolia: {},
+          },
+        },
+      };
+
+      function createTree(container, data) {
+        const ulPadre = document.createElement("li");
+
+        for (let objeto in data) {
+          let li = document.createElement("li");
+          li.textContent = objecto;
+
+          /* si el valor del 'objeto', la parte derecha, tiene valores, se llama
+           recursivaemnte para que genere un <ul> y los <li>, de esa parte derecha.*/
+          if (Object.values(data[objeto]).length > 0) {
+            createTree(li, data[objeto]);
+          }
+          ulPadre.append(li);
         }
+        container.append(ulPadre);
       }
-    };
 
-    function createTree(container, data) {
-      /* tu código */
-    }
-
-    createTree(document.getElementById('tree'), data);
-  </script>
-
-</body>
+      createTree(document.getElementById("tree"), data);
+    </script>
+  </body>
 </html>
